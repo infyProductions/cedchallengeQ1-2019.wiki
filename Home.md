@@ -12,7 +12,9 @@ Goals:
 Find the two hidden easter egg and unlock the phassphase to reveal a special secret!
 
 RULES:
-1. Find the two eggs hidden in the main menu by typing the corresponding code needed to execute. (Options 1 and 2 are not counted since they're the same message anyways.
+1. Find the two eggs hidden in the main menu by typing the corresponding code needed to execute. (Options 1 and 2 are not counted since they're the same message anyways.)
 2. Have fun! If you're a filipino! you can read it or translate it.
 
 Results day: February 15,2019
+
+Repository and download link: https://github.com/CedMIX-Productions/cedchallengeQ1-2019
