@@ -29,13 +29,12 @@
 ***
 
 >##   COMPATIBILITY (supported operating systems) (supports both 64 and 32 bit operating systems)
-### 1. Windows XP (service pack 2 or higher)
-### 2. Windows Vista
-### 3. Windows 7 (or Server 2008 R2)
-### 4. Windows 8.x (or Server 2012 [R.x])
-### 5. Windows 10 (or Server 2016 - [possibly] 2019]
+### 1. Windows 7 (or Server 2008 R2)
+### 2. Windows 8.x (or Server 2012 [R.x])
+### 3. Windows 10 (or Server 2016 - [possibly] 2019]
 
 ***
-
+> Note: Install first the Microsoft Visual C++ redistributables from 2010 to the newer versions to work!
+***
 ## >  Repository and download link: https://github.com/CedMIX-Productions/cedchallengeQ1-2019
 
