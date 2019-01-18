@@ -1,6 +1,6 @@
 # Welcome to the cedchallengeQ1-2019 wiki!
 
-![two interfaces for haygugma.exe (left) and hugotzzzzz.exe (right)](https://imgur.com/a/UgrXHrF)
+![two interfaces for haygugma.exe (left) and hugotzzzzz.exe (right)](https://i.imgur.com/8uXUG5Z.png)
 
 ## Welcome to the official CedDotCTF 2019 Q1
 
