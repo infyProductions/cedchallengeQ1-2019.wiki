@@ -1,4 +1,4 @@
-# Welcome to haygugma(dot)exe wiki!
+# Welcome to hugotzzzzz(dot)exe wiki!
 
 ![CedLove Utilities, a sequel to Dear Crush](https://i.imgur.com/2eKZZgk.png)
 
