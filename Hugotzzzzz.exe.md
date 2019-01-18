@@ -1,6 +1,6 @@
 # Welcome to haygugma(dot)exe wiki!
 
-![Window title: Dear Crush|Console content: Dear Crush </n>I want to know how you feel about me <3 </n> Do you love me too? Please type the choice accordingly Acceptable choices: [1] YES [2] Definitely YES LOVE ME Choice (number 1 or 2 only):](https://i.imgur.com/puOGFzL.png)
+![CedLove Utilities, a sequel to Dear Crush](https://i.imgur.com/2eKZZgk.png)
 
 ## This a special program for hugot lovers :)
 
